@@ -15,25 +15,6 @@
         --radius: 16px;
         color-scheme: light;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0e1015;
-          --surface: #161922;
-          --surface-2: #1e222e;
-          --ink: #eef0f6;
-          --ink-2: #c6cbda;
-          --muted: #9aa3b8;
-          --line: #2a2f3d;
-          --accent: #a394ff;
-          --accent-strong: #bdb1ff;
-          --accent-soft: #262040;
-          --accent-ink: #17122e;
-          --teal: #3ec9b6;
-          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-          color-scheme: dark;
-        }
-      }
-
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
       @media (prefers-reduced-motion: reduce) {
@@ -199,7 +180,6 @@
         background: var(--accent-soft); color: var(--accent-strong);
         font-weight: 700; font-size: 0.88rem; padding: 0.35rem 0.8rem; border-radius: 999px;
       }
-      @media (prefers-color-scheme: dark) { .award { color: var(--accent); } }
 
       /* Projects */
       .filters { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.6rem; }
@@ -268,7 +248,6 @@
         font-size: 0.78rem; font-weight: 800; padding: 0.15rem 0.55rem; border-radius: 999px;
         vertical-align: middle; margin-left: 0.5rem; letter-spacing: 0.02em;
       }
-      @media (prefers-color-scheme: dark) { .badge-progress { color: var(--accent); } }
 
       /* Recommendations */
       .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 1.4rem; }
@@ -404,7 +383,6 @@
       .cf-status:empty { min-height: 0; }
       .cf-status.is-success { color: var(--teal); }
       .cf-status.is-error { color: #b3261e; }
-      @media (prefers-color-scheme: dark) { .cf-status.is-error { color: #f28b82; } }
 
       /* ---------- Scroll reveal (classes added by JS only) ---------- */
       .reveal {

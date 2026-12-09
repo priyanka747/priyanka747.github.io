@@ -31,8 +31,8 @@
           });
           if (count) {
             count.textContent = shown === cards.length
-              ? "Showing all " + cards.length + " projects"
-              : "Showing " + shown + " of " + cards.length + " projects" +
+              ? "Showing all 45 projects + graphic design gallery"
+              : "Showing " + shown + " of " + cards.length + " items" +
                 (activeFilter !== "all" ? " in " + (labels[activeFilter] || activeFilter) : "") +
                 (q ? " matching \u201C" + input.value.trim() + "\u201D" : "");
           }
