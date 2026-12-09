@@ -346,6 +346,7 @@
       .detail-kicker { font-family: "IBM Plex Mono", monospace; font-size: 0.9rem; color: var(--teal); margin: 0 0 0.6rem; letter-spacing: 0.01em; }
       .detail-title { font-family: "Sora", sans-serif; font-weight: 800; font-size: clamp(2rem, 5.5vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 0.9rem; max-width: 52rem; }
       .detail-desc { color: var(--ink-2); font-size: clamp(1.03rem, 2.2vw, 1.18rem); max-width: 46rem; margin: 0 0 0.5rem; }
+      .detail-actions { margin: 1.1rem 0 0; }
       .detail-section { margin-top: 1.9rem; max-width: 46rem; }
       .detail-section h3 { font-family: "Sora", sans-serif; font-size: 1.12rem; margin: 0 0 0.7rem; }
       .detail-features { margin: 0; padding-left: 1.2rem; color: var(--ink-2); display: grid; gap: 0.4rem; }
