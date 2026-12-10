@@ -105,7 +105,7 @@
       (function () {
         if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         var targets = Array.prototype.slice.call(document.querySelectorAll(
-          ".section-head, .about-grid > *, .job, #projectGrid .card, .design-grid figure, .skill-group, .edu-list li, .quote-card, .contact-card"
+          ".section-head, .about-grid > *, .job, #projectGrid .card, .book-card, .design-grid figure, .skill-group, .edu-list li, .quote-card, .contact-card"
         ));
         if (!targets.length) return;
         targets.forEach(function (el, i) {

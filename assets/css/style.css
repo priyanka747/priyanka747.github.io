@@ -214,12 +214,42 @@
         font-weight: 700; text-decoration: none; min-height: 2.25rem;
       }
       .card-link:hover { text-decoration: underline; }
+      .card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.1rem; margin-top: 0.5rem; }
+      .card-actions .card-link { margin-top: 0; }
+      .card-live-link {
+        display: inline-flex; align-items: center; min-height: 2.25rem;
+        padding: 0.3rem 0.9rem; border-radius: 999px;
+        background: var(--accent); color: var(--accent-ink);
+        font-weight: 700; text-decoration: none;
+        transition: background 0.15s ease;
+      }
+      .card-live-link:hover { background: var(--accent-strong); }
       .design-card { grid-column: 1 / -1; }
       .design-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(180px, 100%), 1fr)); gap: 0.9rem; }
       .design-grid figure { margin: 0; }
       .design-grid .thumb { aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--surface-2); }
       .design-grid img { width: 100%; height: 100%; object-fit: cover; }
       .design-grid figcaption { font-size: 0.88rem; font-weight: 600; color: var(--muted); margin-top: 0.45rem; }
+
+
+      /* Ebooks */
+      .book-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 1.4rem; }
+      .book-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; display: flex; gap: 1.25rem; padding: 1.25rem; box-shadow: var(--shadow);
+      }
+      .book-cover { flex: none; width: 150px; }
+      .book-cover img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; border-radius: 8px; }
+      .book-body { display: flex; flex-direction: column; gap: 0.55rem; min-width: 0; }
+      .book-body h3 { font-family: "Sora", sans-serif; font-size: 1.2rem; margin: 0; letter-spacing: -0.01em; }
+      .book-body p { margin: 0; color: var(--ink-2); font-size: 0.97rem; flex: 1; }
+      @media (max-width: 520px) {
+        .book-card { flex-direction: column; align-items: center; text-align: center; }
+        .book-cover { width: 170px; }
+        .book-body { align-items: center; }
+        .book-body .tags { justify-content: center; }
+        .book-body .card-actions { justify-content: center; }
+      }
 
       /* Skills */
       .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1.25rem; }
@@ -346,7 +376,6 @@
       .detail-kicker { font-family: "IBM Plex Mono", monospace; font-size: 0.9rem; color: var(--teal); margin: 0 0 0.6rem; letter-spacing: 0.01em; }
       .detail-title { font-family: "Sora", sans-serif; font-weight: 800; font-size: clamp(2rem, 5.5vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 0.9rem; max-width: 52rem; }
       .detail-desc { color: var(--ink-2); font-size: clamp(1.03rem, 2.2vw, 1.18rem); max-width: 46rem; margin: 0 0 0.5rem; }
-      .detail-actions { margin: 1.1rem 0 0; }
       .detail-section { margin-top: 1.9rem; max-width: 46rem; }
       .detail-section h3 { font-family: "Sora", sans-serif; font-size: 1.12rem; margin: 0 0 0.7rem; }
       .detail-features { margin: 0; padding-left: 1.2rem; color: var(--ink-2); display: grid; gap: 0.4rem; }
