@@ -3,12 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="color-scheme" content="light">
+    <meta name="color-scheme" content="light dark">
     <meta name="description" content="Priyanka Thakker is a full-stack developer in Amherstburg, Ontario, working remotely across Canada. She builds and supports enterprise web applications with Java, Spring Boot, Angular, React, TypeScript and Node.js.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://priyanka747.github.io/">
-    <meta name="theme-color" content="#4f3cc9">
-    <link rel="icon" type="image/png" href="assets/img/logo.png">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#4f3cc9">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10121a">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
     <title>Priyanka Thakker — Full-Stack Developer in Ontario</title>
     <meta property="og:type" content="profile">
     <meta property="profile:first_name" content="Priyanka">
@@ -375,28 +378,16 @@
           <p class="ex-count" id="projCount" role="status" aria-live="polite">Showing all 45 projects + graphic design gallery</p>
 
           <div class="project-grid" id="projectGrid">
-            <article class="card" data-cats="dev web javascript">
+            <article class="card ex-card" data-cats="websites food javascript">
               <div class="card-media">
-                <a href="portfolio-details-crud-admin-app.html" aria-label="View details for CRUD Admin App"><img src="assets/img/projects/mern/dpmern.png" alt="Screenshot of the MERN CRUD admin app dashboard" width="1280" height="720" loading="lazy">
+                <a href="portfolio-details-spice-basket-indian-grocery.html" aria-label="View details for Spice Basket Indian Grocery"><img src="assets/img/projects/spice-basket-grocery-thumb-v2.jpg" alt="Spice Basket Indian Grocery Indian grocery store website homepage" width="720" height="450" loading="lazy">
               </a></div>
               <div class="card-body">
-                <h3>CRUD Admin App</h3>
-                <p>An admin web application to add new products, edit existing ones and approve customers — a full MERN stack build with a React front end and an Express API.</p>
-                <ul class="tags"><li>MongoDB</li><li>React</li><li>Node.js</li><li>Express</li></ul>
-                <a href="portfolio-details-crud-admin-app.html" class="card-link detail-link" aria-label="View details for CRUD Admin App">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+                <h3>Spice Basket Indian Grocery</h3>
+                <p>Indian grocery store sample — 52 products across 7 shoppable aisles, customer accounts with past orders and loyalty points, pickup and delivery, gift cards, promo codes, weekly deals, recipes and a full store admin.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>Form Handling</li></ul>
+                <div class="card-actions"><a href="portfolio-details-spice-basket-indian-grocery.html" class="card-link detail-link" aria-label="View details for Spice Basket Indian Grocery">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://spice-basket-grocery.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Spice Basket Indian Grocery (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
-
-            <article class="card" data-cats="dev web">
-              <div class="card-media">
-                <a href="portfolio-details-style-stamp.html" aria-label="View details for Style Stamp"><img src="assets/img/logo.png" alt="Screenshot of the Style Stamp admin dashboard" width="1915" height="670" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Style Stamp</h3>
-                <p>Admin platform for an e-commerce business to manage categories and products. I led the back end — database design, wireframes, API, data models and application flow.</p>
-                <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>REST API</li></ul>
-                <a href="portfolio-details-style-stamp.html" class="card-link detail-link" aria-label="View details for Style Stamp">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
-            </article>
-
             <article class="card" data-cats="dev web java">
               <div class="card-media">
                 <a href="portfolio-details-isi-drone.html" aria-label="View details for ISI Drone"><img src="assets/img/projects/isidrone/isi_drone.png" alt="Screenshot of the ISI Drone e-commerce homepage" width="1280" height="598" loading="lazy">
@@ -407,18 +398,6 @@
                 <ul class="tags"><li>Java</li><li>J2EE</li><li>MySQL</li><li>Jenkins</li></ul>
                 <a href="portfolio-details-isi-drone.html" class="card-link detail-link" aria-label="View details for ISI Drone">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
             </article>
-
-            <article class="card" data-cats="dev web">
-              <div class="card-media">
-                <a href="portfolio-details-adorn.html" aria-label="View details for Adorn"><img src="assets/img/projects/adorn/logo.png" alt="Screenshot of the Adorn jewellery e-commerce website" width="1280" height="720" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Adorn</h3>
-                <p>A responsive e-commerce website for a jewellery brand, designed around CSS animation for a polished, moving storefront feel.</p>
-                <ul class="tags"><li>HTML5</li><li>CSS Animations</li><li>Responsive Design</li></ul>
-                <a href="portfolio-details-adorn.html" class="card-link detail-link" aria-label="View details for Adorn">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
-            </article>
-
             <article class="card" data-cats="dev javascript">
               <div class="card-media fit-contain">
                 <a href="portfolio-details-ski-puzzle.html" aria-label="View details for SKI Puzzle"><img src="assets/img/ski.jpg" alt="Artwork for the SKI Puzzle game" width="626" height="626" loading="lazy">
@@ -429,29 +408,96 @@
                 <ul class="tags"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>jQuery</li></ul>
                 <div class="card-actions"><a href="portfolio-details-ski-puzzle.html" class="card-link detail-link" aria-label="View details for SKI Puzzle">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://ski-puzzle.pages.dev" target="_blank" rel="noopener" aria-label="Play it live for SKI Puzzle (opens in new tab)">Play it live ↗</a></div></div>
             </article>
-
-            <article class="card" data-cats="dev java">
-              <div class="card-media fit-contain">
-                <a href="portfolio-details-tic-tac-toe.html" aria-label="View details for Tic-Tac-Toe"><img src="assets/img/tictac.png" alt="Screenshot of the Tic-Tac-Toe game built with Java Swing" width="1200" height="1067" loading="lazy">
+            <article class="card" data-cats="dev web">
+              <div class="card-media">
+                <a href="portfolio-details-style-stamp.html" aria-label="View details for Style Stamp"><img src="assets/img/logo.png" alt="Screenshot of the Style Stamp admin dashboard" width="1915" height="670" loading="lazy">
               </a></div>
               <div class="card-body">
-                <h3>Tic-Tac-Toe</h3>
-                <p>The classic game as a desktop application, built with Java Swing — full game logic, turn handling and win detection in a native window.</p>
-                <ul class="tags"><li>Java</li><li>Swing</li></ul>
-              <a href="portfolio-details-tic-tac-toe.html" class="card-link detail-link" aria-label="View details for Tic-Tac-Toe">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+                <h3>Style Stamp</h3>
+                <p>Admin platform for an e-commerce business to manage categories and products. I led the back end — database design, wireframes, API, data models and application flow.</p>
+                <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>REST API</li></ul>
+                <a href="portfolio-details-style-stamp.html" class="card-link detail-link" aria-label="View details for Style Stamp">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
             </article>
-
-            <article class="card" data-cats="dev java">
-              <div class="card-media fit-contain">
-                <a href="portfolio-details-bank-management-system.html" aria-label="View details for Bank Management System"><img src="assets/img/bank.png" alt="Illustration for the Bank Management System console application" width="480" height="303" loading="lazy">
+            <article class="card ex-card" data-cats="websites pro javascript">
+              <div class="card-media">
+                <a href="portfolio-details-ledgerline-accounting.html" aria-label="View details for Ledgerline Accounting"><img src="assets/img/projects/ledgerline-thumb-v2.jpg" alt="Ledgerline Accounting accountant website homepage" width="720" height="450" loading="lazy">
               </a></div>
               <div class="card-body">
-                <h3>Bank Management System</h3>
-                <p>A console application that lets users create accounts and manage transactions, written in C++.</p>
-                <ul class="tags"><li>C++</li><li>Console App</li></ul>
-                <a href="portfolio-details-bank-management-system.html" class="card-link detail-link" aria-label="View details for Bank Management System">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+                <h3>Ledgerline Accounting</h3>
+                <p>Accountant sample — personal and corporate tax, bookkeeping, payroll and advisory, with a tax estimator, a client portal with secure document uploads, advisor booking and a tax guides blog.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>Form Handling</li></ul>
+                <div class="card-actions"><a href="portfolio-details-ledgerline-accounting.html" class="card-link detail-link" aria-label="View details for Ledgerline Accounting">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://ledgerline-accounting.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Ledgerline Accounting (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
-
+            <article class="card ex-card" data-cats="websites home javascript">
+              <div class="card-media">
+                <a href="portfolio-details-clearpane-glass-cleaning.html" aria-label="View details for ClearPane Glass Cleaning"><img src="assets/img/projects/clearpane-thumb-v1.jpg" alt="ClearPane Glass Cleaning website homepage" width="720" height="450" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>ClearPane Glass Cleaning</h3>
+                <p>Glass cleaning sample — dark theme with a drag-to-compare before &amp; after slider, residential and commercial services, recurring storefront plans, a free quote form and a Windsor-Essex service-area map.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="card-actions"><a href="portfolio-details-clearpane-glass-cleaning.html" class="card-link detail-link" aria-label="View details for ClearPane Glass Cleaning">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://clearpane-glass.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for ClearPane Glass Cleaning (opens in new tab)">Visit live site ↗</a></div></div>
+            </article>
+            <article class="card ex-card" data-cats="websites retail javascript">
+              <div class="card-media">
+                <a href="portfolio-details-onyx-and-ember-menswear.html" aria-label="View details for Onyx &amp; Ember Menswear"><img src="assets/img/projects/mens-thumb-v1.jpg" alt="Onyx and Ember Menswear mens clothing store website homepage" width="720" height="450" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Onyx &amp; Ember Menswear</h3>
+                <p>Men's clothing store sample — tees, hoodies, jackets, shirts and jeans in black &amp; ember orange, with shop category filters, a size guide, a working cart and an order inquiry form.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="card-actions"><a href="portfolio-details-onyx-and-ember-menswear.html" class="card-link detail-link" aria-label="View details for Onyx &amp; Ember Menswear">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://onyx-and-ember.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Onyx &amp; Ember Menswear (opens in new tab)">Visit live site ↗</a></div></div>
+            </article>
+            <article class="card ex-card" data-cats="websites retail javascript">
+              <div class="card-media">
+                <a href="portfolio-details-wick-and-glow-candle-co.html" aria-label="View details for Wick &amp; Glow Candle Co."><img src="assets/img/projects/candle-thumb.png" alt="Wick and Glow Candle Co. website homepage" width="720" height="450" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Wick &amp; Glow Candle Co.</h3>
+                <p>Hand-poured soy candle shop sample — collections, gift sets and an order inquiry form.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="card-actions"><a href="portfolio-details-wick-and-glow-candle-co.html" class="card-link detail-link" aria-label="View details for Wick &amp; Glow Candle Co.">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://wick-and-glow.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Wick &amp; Glow Candle Co. (opens in new tab)">Visit live site ↗</a></div></div>
+            </article>
+            <article class="card ex-card" data-cats="websites pro javascript">
+              <div class="card-media">
+                <a href="portfolio-details-copperfield-mortgage.html" aria-label="View details for Copperfield Mortgage"><img src="assets/img/projects/copperfield-mortgage-thumb-v1.jpg" alt="Copperfield Mortgage mortgage brokerage website homepage" width="720" height="450" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Copperfield Mortgage</h3>
+                <p>Mortgage brokerage sample — first-time buyers, renewals, refinancing and investment mortgages, with a working payment calculator and sample rates.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="card-actions"><a href="portfolio-details-copperfield-mortgage.html" class="card-link detail-link" aria-label="View details for Copperfield Mortgage">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://copperfield-mortgage.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Copperfield Mortgage (opens in new tab)">Visit live site ↗</a></div></div>
+            </article>
+            <article class="card ex-card" data-cats="websites community javascript">
+              <div class="card-media">
+                <a href="portfolio-details-the-groomed-gent.html" aria-label="View details for The Groomed Gent"><img src="assets/img/projects/the-groomed-gent-thumb-v1.jpg" alt="The Groomed Gent men's salon website homepage" width="720" height="450" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>The Groomed Gent</h3>
+                <p>Men's salon sample — a classic barbershop with fades, beard trims and hot-towel shaves, plus online chair booking.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="card-actions"><a href="portfolio-details-the-groomed-gent.html" class="card-link detail-link" aria-label="View details for The Groomed Gent">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://the-groomed-gent.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for The Groomed Gent (opens in new tab)">Visit live site ↗</a></div></div>
+            </article>
+            <article class="card" data-cats="dev web javascript">
+              <div class="card-media">
+                <a href="portfolio-details-crud-admin-app.html" aria-label="View details for CRUD Admin App"><img src="assets/img/projects/mern/dpmern.png" alt="Screenshot of the MERN CRUD admin app dashboard" width="1280" height="720" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>CRUD Admin App</h3>
+                <p>An admin web application to add new products, edit existing ones and approve customers — a full MERN stack build with a React front end and an Express API.</p>
+                <ul class="tags"><li>MongoDB</li><li>React</li><li>Node.js</li><li>Express</li></ul>
+                <a href="portfolio-details-crud-admin-app.html" class="card-link detail-link" aria-label="View details for CRUD Admin App">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+            </article>
+            <article class="card" data-cats="dev web">
+              <div class="card-media">
+                <a href="portfolio-details-adorn.html" aria-label="View details for Adorn"><img src="assets/img/projects/adorn/logo.png" alt="Screenshot of the Adorn jewellery e-commerce website" width="1280" height="720" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Adorn</h3>
+                <p>A responsive e-commerce website for a jewellery brand, designed around CSS animation for a polished, moving storefront feel.</p>
+                <ul class="tags"><li>HTML5</li><li>CSS Animations</li><li>Responsive Design</li></ul>
+                <a href="portfolio-details-adorn.html" class="card-link detail-link" aria-label="View details for Adorn">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+            </article>
             <article class="card design-card" data-cats="design">
               <div class="card-body">
                 <h3>Graphic Design</h3>
@@ -497,6 +543,26 @@
                 <ul class="tags"><li>Illustrator</li><li>Photoshop</li><li>CorelDRAW</li></ul>
               </div>
             </article>
+            <article class="card" data-cats="dev java">
+              <div class="card-media fit-contain">
+                <a href="portfolio-details-tic-tac-toe.html" aria-label="View details for Tic-Tac-Toe"><img src="assets/img/tictac.png" alt="Screenshot of the Tic-Tac-Toe game built with Java Swing" width="1200" height="1067" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Tic-Tac-Toe</h3>
+                <p>The classic game as a desktop application, built with Java Swing — full game logic, turn handling and win detection in a native window.</p>
+                <ul class="tags"><li>Java</li><li>Swing</li></ul>
+              <a href="portfolio-details-tic-tac-toe.html" class="card-link detail-link" aria-label="View details for Tic-Tac-Toe">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+            </article>
+            <article class="card" data-cats="dev java">
+              <div class="card-media fit-contain">
+                <a href="portfolio-details-bank-management-system.html" aria-label="View details for Bank Management System"><img src="assets/img/bank.png" alt="Illustration for the Bank Management System console application" width="480" height="303" loading="lazy">
+              </a></div>
+              <div class="card-body">
+                <h3>Bank Management System</h3>
+                <p>A console application that lets users create accounts and manage transactions, written in C++.</p>
+                <ul class="tags"><li>C++</li><li>Console App</li></ul>
+                <a href="portfolio-details-bank-management-system.html" class="card-link detail-link" aria-label="View details for Bank Management System">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div>
+            </article>
             <article class="card ex-card" data-cats="websites pro javascript">
               <div class="card-media">
                 <a href="portfolio-details-firefly-digital.html" aria-label="View details for Firefly Digital"><img src="assets/img/projects/firefly-digital-thumb-v1.jpg" alt="Firefly Digital marketing agency website homepage" width="720" height="450" loading="lazy">
@@ -516,16 +582,6 @@
                 <p>Snow removal sample — driveway and walkway clearing, salting and commercial lot plowing, with a snowfall-trigger gauge, seasonal plans and a quote form with a sample estimator.</p>
                 <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <div class="card-actions"><a href="portfolio-details-driftline-snow-co.html" class="card-link detail-link" aria-label="View details for DriftLine Snow Co.">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://driftline-snow.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for DriftLine Snow Co. (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
-            <article class="card ex-card" data-cats="websites pro javascript">
-              <div class="card-media">
-                <a href="portfolio-details-copperfield-mortgage.html" aria-label="View details for Copperfield Mortgage"><img src="assets/img/projects/copperfield-mortgage-thumb-v1.jpg" alt="Copperfield Mortgage mortgage brokerage website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Copperfield Mortgage</h3>
-                <p>Mortgage brokerage sample — first-time buyers, renewals, refinancing and investment mortgages, with a working payment calculator and sample rates.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                <div class="card-actions"><a href="portfolio-details-copperfield-mortgage.html" class="card-link detail-link" aria-label="View details for Copperfield Mortgage">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://copperfield-mortgage.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Copperfield Mortgage (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
             <article class="card ex-card" data-cats="websites pro javascript">
               <div class="card-media">
@@ -577,16 +633,6 @@
                 <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <div class="card-actions"><a href="portfolio-details-serenity-bloom-spa.html" class="card-link detail-link" aria-label="View details for Serenity Bloom Spa">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://serenity-bloom-spa.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Serenity Bloom Spa (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
-            <article class="card ex-card" data-cats="websites community javascript">
-              <div class="card-media">
-                <a href="portfolio-details-the-groomed-gent.html" aria-label="View details for The Groomed Gent"><img src="assets/img/projects/the-groomed-gent-thumb-v1.jpg" alt="The Groomed Gent men's salon website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>The Groomed Gent</h3>
-                <p>Men's salon sample — a classic barbershop with fades, beard trims and hot-towel shaves, plus online chair booking.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                <div class="card-actions"><a href="portfolio-details-the-groomed-gent.html" class="card-link detail-link" aria-label="View details for The Groomed Gent">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://the-groomed-gent.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for The Groomed Gent (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
             <article class="card ex-card" data-cats="websites food javascript">
               <div class="card-media">
                 <a href="portfolio-details-ember-crust-pizza-co.html" aria-label="View details for Ember Crust Pizza Co."><img src="assets/img/projects/ember-crust-pizza-thumb-v1.jpg" alt="Ember Crust Pizza Co. pizza store website homepage" width="720" height="450" loading="lazy">
@@ -627,36 +673,6 @@
                 <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <div class="card-actions"><a href="portfolio-details-petal-and-stem.html" class="card-link detail-link" aria-label="View details for Petal &amp; Stem">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://petal-and-stem-c2t.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Petal &amp; Stem (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
-            <article class="card ex-card" data-cats="websites food javascript">
-              <div class="card-media">
-                <a href="portfolio-details-spice-basket-indian-grocery.html" aria-label="View details for Spice Basket Indian Grocery"><img src="assets/img/projects/spice-basket-grocery-thumb-v2.jpg" alt="Spice Basket Indian Grocery Indian grocery store website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Spice Basket Indian Grocery</h3>
-                <p>Indian grocery store sample — 52 products across 7 shoppable aisles, customer accounts with past orders and loyalty points, pickup and delivery, gift cards, promo codes, weekly deals, recipes and a full store admin.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>Form Handling</li></ul>
-                <div class="card-actions"><a href="portfolio-details-spice-basket-indian-grocery.html" class="card-link detail-link" aria-label="View details for Spice Basket Indian Grocery">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://spice-basket-grocery.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Spice Basket Indian Grocery (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
-            <article class="card ex-card" data-cats="websites pro javascript">
-              <div class="card-media">
-                <a href="portfolio-details-ledgerline-accounting.html" aria-label="View details for Ledgerline Accounting"><img src="assets/img/projects/ledgerline-thumb-v2.jpg" alt="Ledgerline Accounting accountant website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Ledgerline Accounting</h3>
-                <p>Accountant sample — personal and corporate tax, bookkeeping, payroll and advisory, with a tax estimator, a client portal with secure document uploads, advisor booking and a tax guides blog.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>Form Handling</li></ul>
-                <div class="card-actions"><a href="portfolio-details-ledgerline-accounting.html" class="card-link detail-link" aria-label="View details for Ledgerline Accounting">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://ledgerline-accounting.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Ledgerline Accounting (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
-            <article class="card ex-card" data-cats="websites home javascript">
-              <div class="card-media">
-                <a href="portfolio-details-clearpane-glass-cleaning.html" aria-label="View details for ClearPane Glass Cleaning"><img src="assets/img/projects/clearpane-thumb-v1.jpg" alt="ClearPane Glass Cleaning website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>ClearPane Glass Cleaning</h3>
-                <p>Glass cleaning sample — dark theme with a drag-to-compare before &amp; after slider, residential and commercial services, recurring storefront plans, a free quote form and a Windsor-Essex service-area map.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                <div class="card-actions"><a href="portfolio-details-clearpane-glass-cleaning.html" class="card-link detail-link" aria-label="View details for ClearPane Glass Cleaning">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://clearpane-glass.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for ClearPane Glass Cleaning (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
             <article class="card ex-card" data-cats="websites pro javascript">
               <div class="card-media">
                 <a href="portfolio-details-haven-and-hue-interiors.html" aria-label="View details for Haven &amp; Hue Interiors"><img src="assets/img/projects/interior-thumb-v1.jpg" alt="Haven and Hue Interiors interior design website homepage" width="720" height="450" loading="lazy">
@@ -696,16 +712,6 @@
                 <p>Country destination sample — a home-style restaurant with a full breakfast &amp; lunch menu, an ice cream parlour with 24 flavours and an 18-hole mini golf course, with party packages and a booking inquiry form.</p>
                 <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <div class="card-actions"><a href="portfolio-details-willow-creek-kitchen-and-greens.html" class="card-link detail-link" aria-label="View details for Willow Creek Kitchen &amp; Greens">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://willow-creek-kitchen.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Willow Creek Kitchen &amp; Greens (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
-            <article class="card ex-card" data-cats="websites retail javascript">
-              <div class="card-media">
-                <a href="portfolio-details-onyx-and-ember-menswear.html" aria-label="View details for Onyx &amp; Ember Menswear"><img src="assets/img/projects/mens-thumb-v1.jpg" alt="Onyx and Ember Menswear mens clothing store website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Onyx &amp; Ember Menswear</h3>
-                <p>Men's clothing store sample — tees, hoodies, jackets, shirts and jeans in black &amp; ember orange, with shop category filters, a size guide, a working cart and an order inquiry form.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                <div class="card-actions"><a href="portfolio-details-onyx-and-ember-menswear.html" class="card-link detail-link" aria-label="View details for Onyx &amp; Ember Menswear">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://onyx-and-ember.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Onyx &amp; Ember Menswear (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
             <article class="card ex-card" data-cats="websites home javascript">
               <div class="card-media">
@@ -846,16 +852,6 @@
                 <p>Yoga &amp; Pilates studio sample — class schedule, pricing and a class booking inquiry form.</p>
                 <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <div class="card-actions"><a href="portfolio-details-lotus-flow-studio.html" class="card-link detail-link" aria-label="View details for Lotus Flow Studio">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://lotus-flow-studio.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Lotus Flow Studio (opens in new tab)">Visit live site ↗</a></div></div>
-            </article>
-            <article class="card ex-card" data-cats="websites retail javascript">
-              <div class="card-media">
-                <a href="portfolio-details-wick-and-glow-candle-co.html" aria-label="View details for Wick &amp; Glow Candle Co."><img src="assets/img/projects/candle-thumb.png" alt="Wick and Glow Candle Co. website homepage" width="720" height="450" loading="lazy">
-              </a></div>
-              <div class="card-body">
-                <h3>Wick &amp; Glow Candle Co.</h3>
-                <p>Hand-poured soy candle shop sample — collections, gift sets and an order inquiry form.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                <div class="card-actions"><a href="portfolio-details-wick-and-glow-candle-co.html" class="card-link detail-link" aria-label="View details for Wick &amp; Glow Candle Co.">View details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a><a class="card-live-link" href="https://wick-and-glow.pages.dev" target="_blank" rel="noopener" aria-label="Visit live site for Wick &amp; Glow Candle Co. (opens in new tab)">Visit live site ↗</a></div></div>
             </article>
             <article class="card ex-card" data-cats="websites home javascript">
               <div class="card-media">
